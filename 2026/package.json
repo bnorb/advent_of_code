@@ -1,0 +1,13 @@
+{
+  "name": "aoc2026",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "@types/node": "24.19.4"
+  },
+  "scripts": {
+    "build": "tsc main.ts",
+    "run": "node ./dist/main.js"
+  }
+}

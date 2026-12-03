@@ -157,5 +157,6 @@ EOF
     echo ""
   done
 else
+  mkdir -p ./$YEAR/input
   runYear $YEAR
 fi
